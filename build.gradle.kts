@@ -24,7 +24,7 @@ dependencies {
     val slf4jVersion = "2.0.20"
     val ktorVersion = "3.6.2"
 
-    val exposedVersion = "1.6.1"
+    val exposedVersion = "1.6.2"
 
     val hikariVersion = "7.1.0"
     val sqliteVersion = "3.55.0.0"
